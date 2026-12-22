@@ -60,7 +60,7 @@ export function Login() {
       navigate(from && (from === '/' || from.startsWith('/hostels') || from.startsWith(homeFor(user))) ? from : homeFor(user), { replace: true });
     } catch (err) { setFormErr(errorMessage(err)); setErrs(fieldErrors(err)); } finally { setBusy(false); }
   };
-  const demo = (id) => setF({ identifier: id, password: 'basera2026' });
+  
 
   return (
     <Shell title="Log in" subtitle="Welcome back. Log in to manage your bookings or hostels.">
@@ -71,9 +71,6 @@ export function Login() {
         <div className="row between"><span /><Link to="/forgot-password" className="small" style={{ color: 'var(--accent)', fontWeight: 700 }}>Forgot password?</Link></div>
         <button className="btn btn-primary btn-block" disabled={busy}>{busy ? 'Logging in…' : 'Log in'}</button>
         <p className="small muted" style={{ textAlign: 'center' }}>New to Basera? <Link to="/signup" style={{ color: 'var(--accent)', fontWeight: 700 }}>Create a student account</Link></p>
-        <div className="demo"><b>Demo accounts</b> (password basera2026)
-          <button type="button" onClick={() => demo('ali@student.pk')}>Use student: ali@student.pk</button>
-          <button type="button" onClick={() => demo('admin@basera.pk')}>Use owner/admin: admin@basera.pk</button></div>
       </form>
     </Shell>
   );

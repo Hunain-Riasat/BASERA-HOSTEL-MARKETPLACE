@@ -96,7 +96,7 @@ export default function Home() {
       <section className="block alt" id="contact">
         <div className="container stack" style={{ alignItems: 'center', textAlign: 'center' }}>
           <span className="eyebrow">Get in touch</span><h2>Need help finding a hostel?</h2><p className="muted">Basera makes your accommodation search easier.</p>
-          <a className="btn btn-primary" href="mailto:basera@example.com"><Icon name="mail" />Contact us</a>
+          <a className="btn btn-primary" href="mailto:hunainriasat@gmail.com"><Icon name="mail" />Contact us</a>
         </div>
       </section>
     </>

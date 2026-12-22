@@ -34,7 +34,7 @@ export default function PublicLayout() {
       <footer className="site-foot">
         <div className="container cols">
           <div className="stack"><Link to="/" className="logo">basera<i>.</i></Link><p className="small muted" style={{ maxWidth: '34ch' }}>Verified hostels for students and job-holders across Pakistan.</p></div>
-          <div className="small muted stack" style={{ gap: 4 }}><b style={{ color: 'var(--ink)' }}>Basera</b><span>Lahore, Pakistan</span><span>basera@example.com</span><span>© 2026 Basera. Student Hostel Marketplace.</span></div>
+          <div className="small muted stack" style={{ gap: 4 }}><b style={{ color: 'var(--ink)' }}>Basera</b><span>Lahore, Pakistan</span><a href="mailto:hunainriasat@gmail.com">Want to purchase? hunainriasat@gmail.com</a><span>© 2026 Basera. Student Hostel Marketplace.</span></div>
         </div>
       </footer>
     </>
