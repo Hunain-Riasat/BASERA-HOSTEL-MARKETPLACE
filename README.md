@@ -191,8 +191,8 @@ Application: `http://localhost:5173`
 
 | Role | Email | Username | Password |
 |---|---|---|---|
-| Owner/Admin | admin@basera.pk | tariq | basera2026 |
-| Student | ali@student.pk | ali | basera2026 |
+| Owner/Admin | admin@basera.pk | tariq | basera***6 |
+| Student | ali@student.pk | ali | basera***6 |
 
 ## Testing
 
